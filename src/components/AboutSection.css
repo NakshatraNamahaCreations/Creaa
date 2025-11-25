@@ -1,0 +1,205 @@
+.about-section {
+  width: 100%;
+  /* padding: 50px 60px; */
+  background-color: #ffffff;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.about-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.about-widget-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.about-heading {
+  margin: 0;
+}
+
+.about-title {
+  font-family:  "Alata", Sans-serif;
+  color: #000;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0;
+  text-align: center;
+  
+}
+
+.about-title.about-subtitle {
+  font-size: 16px;
+  font-weight: 400;
+  color:black;
+  line-height: 1.7;
+  margin-top: 10px;
+}
+
+.about-image {
+  width: 100%;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.about-widget-container {
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s, transform 0.4s;
+  box-sizing: border-box;
+}
+
+.image-circle-wrapper {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  margin: 0 auto;
+  border-radius: 50%;
+  border: 15px solid #F58732;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(-30px);
+}
+
+.image-circle-wrapper:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(245, 135, 50, 0.3);
+}
+
+.about-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  box-sizing: border-box;
+  border-radius: 50%;
+}
+
+/* Float Animation - Removed */
+
+.about-illustration-img {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  box-sizing: border-box;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1024px) {
+  .about-section {
+    padding: 60px 40px;
+  }
+
+  .about-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .about-column {
+    width: 100%;
+  }
+
+  .about-title {
+    font-size: 28px;
+  }
+
+  .about-title.about-subtitle {
+    font-size: 15px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .about-section {
+    padding: 60px 30px;
+  }
+
+  .about-title {
+    font-size: 24px;
+  }
+
+  .about-title.about-subtitle {
+    font-size: 14px;
+  }
+
+  .about-illustration-img {
+    max-width: 90%;
+  }
+
+  .image-circle-wrapper {
+    width: 250px;
+    height: 250px;
+    border-width: 12px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .about-section {
+    padding: 40px 20px;
+  }
+
+  .about-title {
+    font-size: 20px;
+  }
+
+  .about-title.about-subtitle {
+    font-size: 13px;
+  }
+
+  .about-illustration-img {
+    max-width: 85%;
+  }
+
+  .image-circle-wrapper {
+    width: 200px;
+    height: 200px;
+    border-width: 10px;
+  }
+}
+
+/* FadeInDown and Float animations */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+

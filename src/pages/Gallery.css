@@ -1,0 +1,383 @@
+.gallery-page {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Banner Section */
+.gallery-banner-section {
+  position: relative;
+  width: 100%;
+  margin-bottom: 0;
+}
+
+.gallery-banner-image {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+
+.gallery-banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3));
+  z-index: 1;
+}
+
+.gallery-heading-wrapper {
+  position: relative;
+  width: auto;
+  max-width: auto;
+  top: -50px;
+  text-align: center;
+  z-index: 2;
+}
+
+/* Elementor Heading Title Styles */
+.elementor-heading-title {
+  line-height: 1;
+  margin: 0;
+  padding: 0;
+}
+
+.gallery-title {
+  font-family: "Poppins", Sans-serif;
+  font-size: 60px;
+  font-weight: 600;
+  color: #FFFFFF;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .gallery-banner-image {
+    height: 300px;
+  }
+
+  .gallery-title {
+    font-size: 36px;
+  }
+
+  .gallery-heading-wrapper {
+    top: -30px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .gallery-title {
+    font-size: 28px;
+  }
+}
+
+/* Content Section */
+.gallery-content-section {
+  padding: 60px 0;
+  background-color: #ffffff;
+  width: 100%;
+}
+
+.gallery-content-section .elementor-container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* Elementor Widget Wrap */
+.elementor-widget-wrap {
+  align-content: flex-start;
+  flex-wrap: wrap;
+  position: relative;
+  width: 100%;
+}
+
+.elementor:not(.elementor-bc-flex-widget) .elementor-widget-wrap {
+  display: flex;
+  flex-direction: column;
+}
+
+.elementor-column-gap-default > .elementor-column > .elementor-element-populated {
+  padding: 10px;
+}
+
+/* Section Heading */
+.ekit-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.ekit-heading--title.elementskit-section-title {
+  font-family: "Poppins", Sans-serif;
+  font-size: 28px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+/* Gallery Sections */
+.elementor-section.elementor-inner-section {
+  margin-bottom: 0;
+  margin-top: 0;
+  width: 100%;
+}
+
+.elementor-section.elementor-inner-section:first-of-type {
+  margin-bottom: 0;
+}
+
+.elementor-section.elementor-inner-section:last-of-type {
+  margin-top: 0;
+}
+
+.elementor-section .elementor-container {
+  display: flex;
+  flex-wrap: nowrap;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.elementor-col-33 {
+  width: 33.333%;
+  padding: 0;
+  box-sizing: border-box;
+  flex: 0 0 33.333%;
+  max-width: 33.333%;
+}
+
+.elementor-element > .elementor-element-populated {
+  margin: 0px 0px 0px 0px;
+  --e-column-margin-right: 0px;
+  --e-column-margin-left: 0px;
+  padding: 10px;
+}
+
+.elementor-section.elementor-inner-section .elementor-container {
+  margin-bottom: 0;
+}
+
+/* Image Card Styles */
+.small-gutters {
+  margin: 0;
+}
+
+.image-card-v3 {
+  position: relative;
+  overflow: hidden;
+}
+
+.profile-image-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  width: 100%;
+  aspect-ratio: 450 / 300;
+}
+
+.profile-image-card img {
+  border-radius: 0%;
+  width: 100%;
+  height: 100%;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  border: none;
+  max-width: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -o-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+.ekit-team-img.profile-image-card > img {
+  width: 100%;
+}
+
+.ekit-team-img > img {
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: inherit;
+}
+
+.ekit-team-style-long_height_hover > img {
+  display: block;
+}
+
+.profile-image-card:hover img {
+  transform: scale(1.1);
+}
+
+.hover-area {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.profile-image-card:hover .hover-area {
+  opacity: 1;
+}
+
+.profile-body {
+  color: #ffffff;
+  text-align: center;
+}
+
+.profile-title {
+  margin: 0;
+  padding: 0;
+}
+
+.profile-title a {
+  color: #ffffff;
+  text-decoration: none;
+  font-family: "Poppins", Sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  display: block;
+  text-align: center;
+}
+
+.profile-title a:hover {
+  color: #ffffff;
+}
+
+.profile-designation {
+  margin: 5px 0 0 0;
+  padding: 0;
+  font-size: 14px;
+}
+
+/* Modal Styles */
+.image-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+}
+
+.image-modal-content {
+  position: relative;
+  max-width: 90%;
+  max-height: 90%;
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.image-modal-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: transparent;
+  border: none;
+  color: #333;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 5px 10px;
+  z-index: 10000;
+  transition: color 0.3s ease;
+}
+
+.image-modal-close:hover {
+  color: #F58732;
+}
+
+.image-modal-img {
+  max-width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.image-modal-title {
+  font-family: "Poppins", Sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+  text-align: center;
+}
+
+/* Text Center */
+.ekit-wid-con .text-center {
+  text-align: center !important;
+}
+
+.ekit-wid-con a, .ekit-wid-con b, .ekit-wid-con div, .ekit-wid-con li, .ekit-wid-con ul {
+  -webkit-tap-highlight-color: transparent;
+  outline: 0;
+}
+
+/* Responsive Design for Gallery */
+@media screen and (max-width: 768px) {
+  .elementor-col-33 {
+    width: 50%;
+  }
+
+  .gallery-content-section {
+    padding: 40px 0;
+  }
+
+  .ekit-heading--title.elementskit-section-title {
+    font-size: 24px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .elementor-col-33 {
+    width: 100%;
+  }
+
+  .gallery-content-section .elementor-container {
+    padding: 0 15px;
+  }
+
+  .ekit-heading--title.elementskit-section-title {
+    font-size: 20px;
+  }
+
+  .profile-title a {
+    font-size: 16px;
+  }
+}
+

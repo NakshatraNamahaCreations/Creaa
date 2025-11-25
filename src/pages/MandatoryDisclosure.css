@@ -1,0 +1,468 @@
+.mandatory-disclosure-page {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Banner Section */
+.mandatory-disclosure-banner-section {
+  position: relative;
+  width: 100%;
+  margin-bottom: 0;
+}
+
+.mandatory-disclosure-banner-image {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+
+.mandatory-disclosure-banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3));
+  z-index: 1;
+}
+
+.mandatory-disclosure-heading-wrapper {
+  position: relative;
+  width: auto;
+  max-width: auto;
+  top: -50px;
+  text-align: center;
+  z-index: 2;
+}
+
+.elementor-heading-title {
+  line-height: 1;
+  margin: 0;
+  padding: 0;
+}
+
+.mandatory-disclosure-title {
+  font-family: "Poppins", Sans-serif;
+  font-size: 60px;
+  font-weight: 600;
+  color: #FFFFFF;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* Content Section */
+.content-wrapper {
+  width: 100%;
+  padding: 60px 0;
+  background-color: #FFFFFF;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section {
+  margin-bottom: 40px;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.section.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.section-title {
+  font-family: "Montserrat", Sans-serif;
+  font-size: 26px;
+  font-weight: 600;
+  color: #F58732;
+  margin-bottom: 20px;
+  margin-top: 0;
+}
+
+/* Table Container */
+.table-container {
+  background-color: rgba(243, 243, 243, 0.41);
+  padding: 20px;
+  border-radius: 0;
+}
+
+.table-wrapper {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 0;
+  overflow: hidden;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.table-row {
+  display: flex;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.table-col {
+  padding: 20px;
+  font-family: "Alata", Sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  word-wrap: break-word;
+  box-sizing: border-box;
+}
+
+.col-1 {
+  flex: 0 0 25%;
+  text-align: center;
+  padding-left: 0;
+  padding-right: 5px;
+}
+
+.col-2 {
+  flex: 0 0 25%;
+  text-align: left;
+  padding-left: 10px;
+  padding-right: 5px;
+}
+
+/* Move INFORMATION column right in first table only */
+.section:first-of-type .col-2 {
+  padding-left: 30px !important;
+}
+
+.col-3 {
+  flex: 0 0 50%;
+  text-align: center;
+  padding-right: 0;
+}
+
+/* Additional columns for Result Class X table */
+.col-4 {
+  flex: 0 0 20%;
+  text-align: center;
+  padding: 10px;
+  font-family: "Alata", Sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+  word-wrap: break-word;
+  box-sizing: border-box;
+}
+
+.col-5 {
+  flex: 0 0 20%;
+  text-align: center;
+  padding: 10px;
+  font-family: "Alata", Sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+  word-wrap: break-word;
+  box-sizing: border-box;
+}
+
+/* Adjust column widths for 5-column table (Result Class X) - 4th section */
+.section:nth-of-type(4) .col-1 {
+  flex: 0 0 8%;
+  text-align: center;
+}
+
+.section:nth-of-type(4) .col-2 {
+  flex: 0 0 20%;
+  padding-left: 10px;
+  text-align: center;
+}
+
+.section:nth-of-type(4) .col-3 {
+  flex: 0 0 24%;
+  text-align: center;
+}
+
+.section:nth-of-type(4) .col-4 {
+  flex: 0 0 24%;
+  text-align: center;
+}
+
+.section:nth-of-type(4) .col-5 {
+  flex: 0 0 24%;
+  text-align: center;
+}
+
+.section:nth-of-type(4) .header-row .col-1,
+.section:nth-of-type(4) .header-row .col-2,
+.section:nth-of-type(4) .header-row .col-3,
+.section:nth-of-type(4) .header-row .col-4,
+.section:nth-of-type(4) .header-row .col-5 {
+  text-align: center;
+}
+
+/* Center buttons in DETAILS column (col-3) for data rows only */
+.table-row:not(.header-row) .col-3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.header-row {
+  background-color: transparent;
+}
+
+.header-row .table-col {
+  font-family: "Poppins", Sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #000000;
+  padding: 10px;
+}
+
+.header-row .col-1 {
+  text-align: center;
+}
+
+.header-row .col-2 {
+  text-align: center;
+}
+
+.header-row .col-3 {
+  text-align: center;
+}
+
+.header-row .col-4,
+.header-row .col-5 {
+  text-align: center;
+}
+
+/* 4-column table styles for Result Class XI */
+.col-year {
+  flex: 0 0 25%;
+  text-align: center;
+  padding: 10px;
+  font-family: "Alata", Sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+  word-wrap: break-word;
+  box-sizing: border-box;
+}
+
+.col-registered {
+  flex: 0 0 25%;
+  text-align: center;
+  padding: 10px;
+  font-family: "Alata", Sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+  word-wrap: break-word;
+  box-sizing: border-box;
+}
+
+.col-passed {
+  flex: 0 0 25%;
+  text-align: center;
+  padding: 10px;
+  font-family: "Alata", Sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+  word-wrap: break-word;
+  box-sizing: border-box;
+}
+
+.col-percentage {
+  flex: 0 0 25%;
+  text-align: center;
+  padding: 10px;
+  font-family: "Alata", Sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+  word-wrap: break-word;
+  box-sizing: border-box;
+}
+
+.header-row .col-year,
+.header-row .col-registered,
+.header-row .col-passed,
+.header-row .col-percentage {
+  font-family: "Poppins", Sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #000000;
+  text-align: center;
+}
+
+/* Document Links - Button Style */
+.document-link {
+  display: inline-block;
+  background-color: #70d670;
+  color: #ffffff;
+  text-decoration: none;
+  font-family: "Alata", Sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 8px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  border: none;
+  text-align: center;
+}
+
+.document-link:hover {
+  background-color: #5fc25f;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.document-link:visited {
+  color: #ffffff;
+  background-color: #70d670;
+}
+
+/* Images Section */
+.images-section {
+  position: relative;
+  margin-top: 40px;
+  margin-bottom: 0px;
+}
+
+.images-container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  gap: 20px;
+}
+
+.image-column {
+  flex: 0 0 calc(50% - 10px);
+  width: calc(50% - 10px);
+}
+
+.image-column:first-child {
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.image-column:last-child {
+  opacity: 0;
+  transform: translateX(50px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.images-section.revealed .image-column:first-child {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.images-section.revealed .image-column:last-child {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Fade In Left Animation */
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Fade In Right Animation */
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.image-widget {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.image-widget-container {
+  width: 100%;
+}
+
+.image-heading {
+  font-family: "Montserrat", Sans-serif;
+  font-size: 30px;
+  font-weight: 600;
+  color: #F58732;
+  margin-bottom: 15px;
+  margin-top: 0;
+  text-align: center;
+}
+
+.school-image {
+  width: 100%;
+  height: 250px;
+  display: block;
+  border-radius: 4px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.school-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .mandatory-disclosure-banner-image {
+    height: 300px;
+  }
+
+  .mandatory-disclosure-title {
+    font-size: 36px;
+  }
+
+  .mandatory-disclosure-heading-wrapper {
+    top: -30px;
+  }
+
+  .content-wrapper {
+    padding: 40px 0;
+  }
+
+  .table-row {
+    flex-direction: column;
+  }
+
+  .col-1,
+  .col-2,
+  .col-3 {
+    width: 100%;
+    padding: 8px;
+  }
+
+  .image-column {
+    flex: 0 0 100%;
+    width: 100%;
+  }
+
+  .images-container {
+    gap: 15px;
+  }
+}

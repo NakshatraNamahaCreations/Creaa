@@ -1,0 +1,339 @@
+/* Testimonials Section */
+.testimonials-section {
+  background-color: #f8f9fa;
+  padding: 80px 0;
+  position: relative;
+}
+
+.elementor-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.elementor-column {
+  width: 100%;
+}
+
+.elementor-widget-wrap {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* Header Styling */
+.testimonials-header-section {
+  margin-bottom: 60px;
+}
+
+.ekit-heading {
+  text-align: center;
+}
+
+.ekit-heading--title {
+  font-family: "Poppins", Sans-serif;
+  font-size: 36px;
+  font-weight: 600;
+  color: #61CE70;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0 0 20px 0;
+}
+
+.ekit-heading__description p {
+  font-family: "Poppins", Sans-serif;
+  font-size: 28px;
+  font-weight: 400;
+  color: #333;
+  margin: 0;
+}
+
+/* Testimonials Slider */
+.elementskit-testimonial-slider {
+  position: relative;
+  width: 100%;
+}
+
+.ekit-main-swiper {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.swiper-wrapper {
+  position: relative;
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: stretch;
+}
+
+.swiper-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+  display: flex;
+  justify-content: center;
+}
+
+.swiper-slide-inner {
+  width: 100%;
+  max-width: 400px;
+  padding: 0 15px;
+}
+
+/* Testimonial Card */
+.elementskit-single-testimonial-slider {
+  background: #ffffff;
+  border: 3px solid #F5C842;
+  border-radius: 15px;
+  padding: 30px 25px;
+  text-align: left;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.elementskit-single-testimonial-slider:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Header with Stars and Quote */
+.elementskit-commentor-header {
+  margin-bottom: 25px;
+  position: relative;
+}
+
+.elementskit-stars {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 15px;
+  list-style: none;
+  padding: 0;
+}
+
+.elementskit-stars li a {
+  display: block;
+  width: 20px;
+  height: 20px;
+}
+
+.elementskit-stars svg {
+  width: 100%;
+  height: 100%;
+  fill: #F5C842;
+}
+
+.elementskit-watermark-icon {
+  position: absolute;
+  top: -10px;
+  right: 10px;
+  font-size: 40px;
+  color: #F5C842;
+  opacity: 0.3;
+}
+
+/* Testimonial Content */
+.elementskit-commentor-content {
+  flex: 1;
+  margin-bottom: 20px;
+}
+
+.elementskit-commentor-content p {
+  font-family: "Poppins", Sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #333;
+  margin: 0;
+  text-align: left;
+}
+
+/* Author Bio */
+.elementskit-commentor-bio {
+  margin-top: auto;
+}
+
+.elementkit-commentor-details {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  text-align: left;
+}
+
+.elementskit-commentor-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #f0f0f0;
+  flex-shrink: 0;
+  border: 2px solid #F5C842;
+  position: relative;
+}
+
+.elementskit-commentor-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  position: relative;
+  z-index: 1;
+}
+
+/* Fallback for broken images */
+.elementskit-commentor-image::before {
+  content: "👤";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 24px;
+  color: #ccc;
+  z-index: 0;
+}
+
+.elementskit-profile-info {
+  text-align: left;
+  flex: 1;
+}
+
+.elementskit-author-name {
+  font-family: "Poppins", Sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  display: block;
+  margin-bottom: 0;
+}
+
+.elementskit-author-des {
+  font-family: "Poppins", Sans-serif;
+  font-size: 14px;
+  color: #666;
+}
+
+/* Pagination Dots */
+.swiper-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 40px;
+  position: static;
+}
+
+.swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #ddd;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  outline: none;
+}
+
+.swiper-pagination-bullet:hover {
+  background-color: #F5C842;
+  transform: scale(1.2);
+}
+
+.swiper-pagination-bullet-active {
+  background-color: #61CE70;
+  transform: scale(1.3);
+}
+
+/* Desktop - Show 3 cards */
+@media screen and (min-width: 1024px) {
+  .swiper-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    position: static;
+  }
+  
+  .swiper-slide {
+    position: static;
+    transform: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+  
+  .swiper-slide-inner {
+    max-width: none;
+    padding: 0;
+  }
+}
+
+/* Tablet - Show 3 cards in smaller layout */
+@media screen and (max-width: 1023px) and (min-width: 768px) {
+  .swiper-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    position: static;
+  }
+  
+  .swiper-slide {
+    position: static;
+    transform: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+  
+  .swiper-slide-inner {
+    max-width: none;
+    padding: 0;
+  }
+  
+  .ekit-heading--title {
+    font-size: 32px;
+  }
+  
+  .ekit-heading__description p {
+    font-size: 24px;
+  }
+}
+
+/* Mobile - Show 1 card with slider */
+@media screen and (max-width: 767px) {
+  .testimonials-section {
+    padding: 60px 0;
+  }
+  
+  .elementor-container {
+    padding: 0 20px;
+  }
+  
+  .ekit-heading--title {
+    font-size: 28px;
+  }
+  
+  .ekit-heading__description p {
+    font-size: 20px;
+  }
+  
+  .swiper-wrapper {
+    height: 400px;
+  }
+  
+  .elementskit-single-testimonial-slider {
+    padding: 30px 20px;
+    min-height: 320px;
+  }
+  
+  .elementskit-commentor-content p {
+    font-size: 14px;
+  }
+  
+  .elementskit-author-name {
+    font-size: 16px;
+  }
+}
